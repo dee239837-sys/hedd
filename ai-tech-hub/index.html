@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 技术讨论集散地</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">AI</span>
+                <span class="brand-text">技术讨论集散地</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#tech-summary" class="nav-link">AI技术</a></li>
+                <li><a href="#ai-map" class="nav-link">AI图谱</a></li>
+                <li><a href="#multi-agent" class="nav-link">多智能体</a></li>
+                <li><a href="#frontier" class="nav-link">前沿发展</a></li>
+                <li><a href="#scenarios" class="nav-link">落地场景</a></li>
+                <li><a href="#daily-rankings" class="nav-link">每日排名</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页 Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">AI 技术讨论集散地</h1>
+                <p class="hero-subtitle">每日汇总 AI 技术动态、图谱解析、多智能体编排、前沿发展与落地场景</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="techCount">128</span>
+                        <span class="stat-label">技术主题</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="dailyTopics">10</span>
+                        <span class="stat-label">每日排名</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="scenarioCount">56</span>
+                        <span class="stat-label">落地场景</span>
+                    </div>
+                </div>
+                <a href="#daily-rankings" class="btn btn-primary">查看今日排名</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI 技术汇总 -->
+    <section id="tech-summary" class="section">
+        <div class="container">
+            <h2 class="section-title">AI 技术汇总</h2>
+            <p class="section-desc">每日精选 AI 技术动态，涵盖大模型、机器学习、深度学习等核心领域</p>
+            <div class="card-grid" id="techCards">
+                <!-- 动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- AI 图谱 -->
+    <section id="ai-map" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">AI 技术图谱</h2>
+            <p class="section-desc">可视化展示 AI 技术栈、知识体系与生态关系</p>
+            <div class="map-container">
+                <div class="map-visual" id="aiMapVisual">
+                    <!-- 动态生成图谱 -->
+                </div>
+                <div class="map-legend">
+                    <h3>图谱说明</h3>
+                    <ul class="legend-list">
+                        <li><span class="legend-dot" style="background: #6366f1;"></span> 基础层：算法、框架、算力</li>
+                        <li><span class="legend-dot" style="background: #8b5cf6;"></span> 模型层：大语言模型、多模态</li>
+                        <li><span class="legend-dot" style="background: #a855f7;"></span> 应用层：智能体、工具链</li>
+                        <li><span class="legend-dot" style="background: #d946ef;"></span> 场景层：行业应用、解决方案</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI 多智能体编排 -->
+    <section id="multi-agent" class="section">
+        <div class="container">
+            <h2 class="section-title">AI 多智能体编排</h2>
+            <p class="section-desc">探索多智能体协作、任务编排与自主决策系统</p>
+            <div class="agent-grid" id="agentGrid">
+                <!-- 动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- AI 前沿发展 -->
+    <section id="frontier" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">AI 前沿发展</h2>
+            <p class="section-desc">追踪 AI 领域最新研究、突破与技术趋势</p>
+            <div class="timeline" id="frontierTimeline">
+                <!-- 动态生成时间线 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 落地业务场景 -->
+    <section id="scenarios" class="section">
+        <div class="container">
+            <h2 class="section-title">落地业务场景</h2>
+            <p class="section-desc">AI 技术在各行各业的实际应用与商业价值</p>
+            <div class="scenario-grid" id="scenarioGrid">
+                <!-- 动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 每日十个排名主题 -->
+    <section id="daily-rankings" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">每日十大热门主题</h2>
+            <p class="section-desc">基于热度、讨论度、影响力综合排名的今日 AI 话题 TOP 10</p>
+            <div class="ranking-header">
+                <span class="ranking-date" id="rankingDate"></span>
+                <button class="btn btn-secondary" id="refreshRankings">刷新排名</button>
+            </div>
+            <div class="ranking-list" id="rankingList">
+                <!-- 动态生成排名 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AI 技术讨论集散地</h3>
+                    <p>每日更新，汇聚 AI 技术精华</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#tech-summary">AI 技术</a></li>
+                        <li><a href="#ai-map">AI 图谱</a></li>
+                        <li><a href="#multi-agent">多智能体</a></li>
+                        <li><a href="#frontier">前沿发展</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>致力于构建最全面的 AI 技术交流平台</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AI 技术讨论集散地. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
