@@ -8,6 +8,7 @@
       @select="handleSelect"
       clearable
       class="search-input"
+      :loading="searchLoading"
     >
       <template #prefix>
         <el-icon><Search /></el-icon>
@@ -25,38 +26,36 @@
 
 <script setup lang="ts">
 import { ref } from 'vue'
+import { useRouter } from 'vue-router'
 import { Search } from '@element-plus/icons-vue'
-import type { StockSuggestion } from '@/types/stock'
+import { useStockStore } from '@/stores/stockStore'
 
-interface Emits {
-  (e: 'select', stock: StockSuggestion): void
-}
-
-const emit = defineEmits<Emits>()
+const router = useRouter()
+const stockStore = useStockStore()
 
 const keyword = ref('')
 const debounceMs = 500
+const searchLoading = ref(false)
 
 const fetchSuggestions = async (queryString: string) => {
   if (!queryString.trim()) {
     return []
   }
 
+  searchLoading.value = true
   try {
-    const response = await fetch(`/api/stocks/search?q=${encodeURIComponent(queryString)}`)
-    if (!response.ok) {
-      return []
-    }
-    const result = await response.json()
-    return result.data || []
+    await stockStore.searchStocksAction(queryString)
+    return stockStore.suggestions
   } catch (error) {
     console.error('Search failed:', error)
     return []
+  } finally {
+    searchLoading.value = false
   }
 }
 
-const handleSelect = (item: StockSuggestion) => {
-  emit('select', item)
+const handleSelect = (item: any) => {
+  router.push(`/stock/${item.code}`)
   keyword.value = ''
 }
 </script>
