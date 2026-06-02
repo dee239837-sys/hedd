@@ -68,58 +68,58 @@
      - 实现 fetchAIAnalysis() action
      - 实现 cancelPendingRequests() action（切换股票时取消请求）
 
-- [ ] 6. 实现股票搜索组件
-   - [ ] 6.1 创建 StockSearch 组件 (src/components/StockSearch.vue)
+- [x] 6. 实现股票搜索组件
+   - [x] 6.1 创建 StockSearch 组件 (src/components/StockSearch.vue)
      - 实现搜索输入框
      - 实现防抖搜索（500ms）
      - 实现搜索建议下拉列表
      - 实现键盘导航（上下箭头、回车）
 
-   - [ ] 6.2 实现 StockSearch 样式
+   - [x] 6.2 实现 StockSearch 样式
      - 添加 Element Plus 样式覆盖
      - 实现响应式布局
 
-- [ ] 7. 实现当日分时走势图组件
-   - [ ] 7.1 创建 IntradayChart 组件 (src/components/IntradayChart.vue)
+- [x] 7. 实现当日分时走势图组件
+   - [x] 7.1 创建 IntradayChart 组件 (src/components/IntradayChart.vue)
      - 实现 ECharts 配置（双 Y 轴：价格 + 成交量）
      - 实现价格曲线绘制
      - 实现成交量柱状图绘制
      - 实现 tooltip 交互
 
-   - [ ] 7.2 实现核心数据展示
+   - [x] 7.2 实现核心数据展示
      - 展示开盘价、收盘价
      - 展示最高价、最低价
      - 展示涨跌幅（带颜色标识）
 
-   - [ ] 7.3 实现交易时段自动刷新
+   - [x] 7.3 实现交易时段自动刷新
      - 检测当前时间是否在交易时段
      - 交易时段内每 3 分钟自动刷新
      - 使用 AbortController 取消未请求
 
-- [ ] 8. 实现技术指标面板组件
-   - [ ] 8.1 创建 TechIndicators 组件 (src/components/TechIndicators.vue)
+- [x] 8. 实现技术指标面板组件
+   - [x] 8.1 创建 TechIndicators 组件 (src/components/TechIndicators.vue)
      - 实现 MA5/MA10/MA20 展示卡片
      - 实现 RSI 指标展示（带超买/超卖状态颜色）
      - 实现 MACD 指标展示（DIF、DEA、MACD 柱）
 
-   - [ ] 8.2 实现指标计算工具函数 (src/utils/indicators.ts)
+   - [x] 8.2 实现指标计算工具函数 (src/utils/indicators.ts)
      - 实现 calculateMA() 函数
      - 实现 calculateRSI() 函数
      - 实现 calculateMACD() 函数
      - 实现 calculateEMA() 辅助函数
 
-   - [ ] 8.3 实现指标状态指示器
+   - [x] 8.3 实现指标状态指示器
      - RSI > 70 显示超买（红色）
      - RSI < 30 显示超卖（绿色）
      - MACD 柱正负显示红绿色
 
-- [ ] 9. 实现近 5 日历史走势组件
-   - [ ] 9.1 创建 HistoryChart 组件 (src/components/HistoryChart.vue)
+- [x] 9. 实现近 5 日历史走势组件
+   - [x] 9.1 创建 HistoryChart 组件 (src/components/HistoryChart.vue)
      - 实现日 K 线图绘制（蜡烛图）
      - 实现 K 线下方的成交量柱状图
      - 实现悬停 tooltip 展示详细数据
 
-   - [ ] 9.2 实现 K 线数据格式化
+   - [x] 9.2 实现 K 线数据格式化
      - 实现阴阳 K 线颜色（涨红跌绿）
      - 实现日期格式化
 
