@@ -1,6 +1,6 @@
 # 实施计划
 
-- [ ] 1. 初始化 Vue 3 项目结构
+- [x] 1. 初始化 Vue 3 项目结构
    - 使用 Vite 创建 Vue 3 + TypeScript 项目
    - 配置项目基础设置（tsconfig.json、vite.config.ts）
    - 安装核心依赖（vue、vue-router、pinia、axios）
