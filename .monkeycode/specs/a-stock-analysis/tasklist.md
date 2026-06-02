@@ -37,29 +37,29 @@
      - 定义 AnalysisInput 接口
      - 定义 TrendType、RecommendationType 联合类型
 
-- [ ] 4. 创建 API 服务层
-   - [ ] 4.1 创建 Axios 实例配置 (src/api/client.ts)
+- [x] 4. 创建 API 服务层
+   - [x] 4.1 创建 Axios 实例配置 (src/api/client.ts)
      - 配置基础 URL 和超时时间
      - 添加请求/响应拦截器
      - 处理通用错误
 
-   - [ ] 4.2 实现股票搜索 API (src/api/stockApi.ts)
+   - [x] 4.2 实现股票搜索 API (src/api/stockApi.ts)
      - 实现 search() 函数
      - 实现 getIntraday() 函数
      - 实现 getTechIndicators() 函数
      - 实现 getDailyKLine() 函数
 
-   - [ ] 4.3 实现 AI 分析 API (src/api/aiAnalysisApi.ts)
+   - [x] 4.3 实现 AI 分析 API (src/api/aiAnalysisApi.ts)
      - 实现 generateReport() 函数
      - 构造 Gemini API 请求 prompt
 
-- [ ] 5. 创建 Pinia 状态管理
-   - [ ] 5.1 创建股票 Store (src/stores/stockStore.ts)
+- [x] 5. 创建 Pinia 状态管理
+   - [x] 5.1 创建股票 Store (src/stores/stockStore.ts)
      - 定义当前股票状态
      - 定义搜索建议状态
      - 定义 loading 和 error 状态
 
-   - [ ] 5.2 实现股票 Store Actions
+   - [x] 5.2 实现股票 Store Actions
      - 实现 searchStocks() action
      - 实现 selectStock() action
      - 实现 fetchIntradayData() action
