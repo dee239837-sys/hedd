@@ -170,55 +170,55 @@
      - 展示热门股票（可选）
      - 引导用户使用搜索功能
 
-- [ ] 13. 配置开发服务器反向代理
-   - [ ] 13.1 配置 Vite 代理 (vite.config.ts)
+- [x] 13. 配置开发服务器反向代理
+   - [x] 13.1 配置 Vite 代理 (vite.config.ts)
      - 配置 /api 代理到后端服务
      - 配置 allowedHosts 为 .monkeycode-ai.online
 
-- [ ] 14.* 编写单元测试
-   - [ ] 14.1* 为技术指标计算函数编写测试 (src/utils/__tests__/indicators.test.ts)
+- [x] 14.* 编写单元测试
+   - [x] 14.1* 为技术指标计算函数编写测试 (src/utils/__tests__/indicators.test.ts)
      - 测试 MA 计算准确性
      - 测试 RSI 计算准确性
      - 测试 MACD 计算准确性
      - 测试边界情况（空数据、单点数据）
 
-   - [ ] 14.2* 为 API 服务层编写测试 (src/api/__tests__/stockApi.test.ts)
+   - [x] 14.2* 为 API 服务层编写测试 (src/api/__tests__/stockApi.test.ts)
      - 使用 mock 数据测试 search() 函数
      - 测试 getIntraday() 函数
      - 测试错误处理逻辑
 
-   - [ ] 14.3* 为组件编写测试 (src/components/__tests__/*.test.ts)
+   - [x] 14.3* 为组件编写测试 (src/components/__tests__/*.test.ts)
      - 测试 StockSearch 组件的搜索和选择
      - 测试 IntradayChart 组件的渲染
      - 测试 TechIndicators 组件的指标显示
 
-- [ ] 15. 检查点 - 确保所有测试通过
+- [x] 15. 检查点 - 确保所有测试通过
    - 运行测试命令验证所有测试通过
    - 如有测试失败，修复代码或测试
 
-- [ ] 16. 配置项目文档
-   - [ ] 16.1 创建项目开发文档 (.monkeycode/docs/)
+- [x] 16. 配置项目文档
+   - [x] 16.1 创建项目开发文档 (.monkeycode/docs/)
      - 创建 INDEX.md（项目概述）
      - 创建 ARCHITECTURE.md（架构文档）
      - 创建 INTERFACES.md（接口定义汇总）
      - 创建 DEVELOPER_GUIDE.md（开发者指南）
 
-- [ ] 17.* 编写 E2E 测试
-   - [ ] 17.1* 安装 Playwright 测试框架
+- [x] 17.* 编写 E2E 测试
+   - [x] 17.1* 安装 Playwright 测试框架
      - 安装 @playwright/test
      - 配置 playwright.config.ts
 
-   - [ ] 17.2* 编写 E2E 测试用例 (e2e/*.spec.ts)
+   - [x] 17.2* 编写 E2E 测试用例 (e2e/*.spec.ts)
      - 测试完整搜索流程
      - 测试股票详情页加载
      - 测试 AI 分析报告生成
 
-- [ ] 18. 检查点 - 最终验证
+- [x] 18. 检查点 - 最终验证
    - 运行 lint 检查代码风格
    - 运行类型检查 (tsc --noEmit)
    - 运行所有测试
    - 启动开发服务器验证功能
 
-- [ ] 19. 更新实施文档
+- [x] 19. 更新实施文档
    - 更新 tasklist.md 标记所有完成任务
    - 提交代码到 git 仓库
